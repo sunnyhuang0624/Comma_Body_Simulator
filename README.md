@@ -5,7 +5,7 @@ openpilot**. openpilot's own body controller (`selfdrive/car/body/carcontroller.
 balance and turn PIDs) balances and drives the simulated robot, so you can test and tune it
 without hardware.
 
-![Isaac Sim: the body balancing under openpilot control](docs/images/isaac_balance.png)
+![Isaac Sim: the body balancing under openpilot control](docs/images/isaac_balance.jpg)
 
 ## How it works
 
@@ -73,7 +73,7 @@ body oscillates by about ±15°, because this openpilot version's locationd upda
 | Turn in place, then stop | balanced, back to ±1° |
 | Real time factor (GUI + camera) | about 0.87 |
 
-![Before and after the wheel-sign fix](docs/images/isaac_before_after.png)
+![Before and after the wheel-sign fix](docs/images/isaac_before_after.jpg)
 
 The first Isaac run fell flat (left): the wheel joint sign was inverted, so "forward" torque
 rolled the wheels backward and pushed the body over. A revolute joint about +Y spinning
